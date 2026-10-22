@@ -39,7 +39,7 @@ BP-rPPG contains data from 305 participants. Each recording session includes:
 
 The dataset is available for approved non-commercial research and educational use.
 
-1. Complete the dataset [usage agreement](https://drive.google.com/file/d/1oKjDxWOxaTu0M9S7ykNCKdAlz6bLGJsb/view?usp=sharing).
+1. Complete the dataset [usage agreement](https://drive.google.com/file/d/1SWKzmzCWd-EQXghX0eZJgaJaC5UYvAXx/view?usp=sharing).
 2. Email the signed agreement to `phd2201101014@iiti.ac.in` and `deeplearning@iiti.ac.in`.
 
 Redistribution of the dataset or derived identifiable content is prohibited without permission from the authors.
